@@ -1,0 +1,105 @@
+/* Galería de trabajos reales */
+.gallery li .work-cap{margin:0;padding:.6rem .85rem;font-size:.9rem;color:var(--muted);background:var(--white)}
+.gallery li:has(.work-cap){display:flex;flex-direction:column}
+[hidden]{display:none!important}
+
+/* Hero: reservar y precios */
+.hero-cta{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem;margin-top:1.2rem}
+.cta-note{margin:0;font-size:.9rem;color:var(--muted)}
+.price-chips{list-style:none;margin:1.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.price-chips li{display:flex;align-items:baseline;gap:.35rem;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem}
+.chip-name{font-weight:700;color:var(--navy)}
+.chip-from{font-size:.8rem;color:var(--muted)}
+.price-chips strong{color:var(--blue);font-size:1.05rem}
+.nav-cta{background:var(--blue);color:#fff!important;border-radius:8px;padding:.45rem .9rem;font-weight:700;text-decoration:none}
+.nav-cta:hover{filter:brightness(1.1)}
+html[data-theme=dark] .price-chips strong{color:#7DD3FC}
+html[data-theme=dark] .nav-cta{background:#0EA5E9;color:#06223A!important}
+@media (max-width:40rem){.hero-cta .btn{width:100%}.price-chips li{flex:1 1 auto}}
+
+/* Encabezado fijo al hacer scroll */
+.site-header{position:sticky;top:0;z-index:50;box-shadow:0 1px 8px rgba(11,37,69,.08)}
+html{scroll-padding-top:5rem}
+
+/* Fondo más calmado */
+.hero{background:linear-gradient(180deg,#EAF4FB 0%,var(--sky) 100%)}
+.hero .bubble{display:none}
+@keyframes scuba-up{0%{transform:translateY(0);opacity:0}15%{opacity:.4}80%{opacity:.3}100%{transform:translateY(-110vh);opacity:0}}
+@keyframes scuba-sway{from{margin-left:-6px}to{margin-left:6px}}
+html[data-theme=dark] .hero{background:linear-gradient(180deg,#0E2338 0%,var(--sky) 100%)}
+
+/* Estrellitas que siguen el cursor (solo con mouse) */
+.spark-layer{position:fixed;inset:0;pointer-events:none;z-index:200;overflow:hidden}
+.spark-layer i{position:absolute;transform:translate(-50%,-50%);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);filter:drop-shadow(0 0 3px rgba(14,165,233,.55));animation:spark 750ms ease-out forwards}
+@keyframes spark{0%{opacity:0;transform:translate(-50%,-50%) scale(.3) rotate(0)}20%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1) rotate(90deg)}}
+@media (prefers-reduced-motion:reduce){.spark-layer{display:none}}
+
+/* Calculadora */
+.calc{padding:3rem 0;background:var(--white)}
+.calc-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:1rem;align-items:start}
+.calc-total{border:1px solid var(--line);border-radius:12px;padding:1rem 1.25rem;display:flex;flex-direction:column;gap:.35rem;background:var(--sky)}
+.calc-total strong{font-size:2rem;color:var(--blue)}
+.calc-dep{color:var(--muted);font-size:.9rem}
+.calc-total .btn{margin-top:.6rem;width:100%}
+#btn-ics2{margin-top:.6rem}
+html[data-theme=dark] .calc-total strong{color:#7DD3FC}
+
+/* Opciones: efecto al seleccionar */
+.opt-body{transition:border-color .2s,background .2s,box-shadow .2s,transform .2s}
+.opt:hover .opt-body{transform:translateY(-2px)}
+.opt input:checked + .opt-body{animation:opt-pop .42s cubic-bezier(.3,1.6,.5,1)}
+.opt input:checked + .opt-body .opt-name::before{display:inline-block;animation:opt-check .4s cubic-bezier(.3,1.8,.5,1)}
+@keyframes opt-pop{0%{transform:scale(.96)}55%{transform:scale(1.045);box-shadow:0 0 0 2px var(--blue) inset,0 0 0 8px rgba(14,165,233,.22)}100%{transform:scale(1)}}
+@keyframes opt-check{0%{transform:scale(0) rotate(-40deg)}100%{transform:scale(1) rotate(0)}}
+@media (prefers-reduced-motion:reduce){.opt input:checked + .opt-body,.opt input:checked + .opt-body .opt-name::before{animation:none}.opt:hover .opt-body{transform:none}}
+
+/* guía para primera vez */
+.mini-steps{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem .9rem}
+.mini-steps li{display:flex;align-items:center;gap:.45rem;font-size:.95rem;color:var(--navy)}
+.mini-steps span{width:1.6rem;height:1.6rem;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.first-time{margin:.6rem 0 0;font-size:.95rem}
+.first-time a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hero-cta .btn-big{animation:cta-nudge 2.6s ease-in-out 1.2s 3}
+@keyframes cta-nudge{0%,100%{transform:translateY(0)}20%{transform:translateY(-5px)}40%{transform:translateY(0)}}
+.guide-intro{margin:.4rem 0 1rem;font-size:1.05rem;font-weight:600;color:var(--navy);background:#E8F4FD;border-left:4px solid var(--blue);padding:.7rem .9rem;border-radius:.5rem}
+html[data-theme=dark] .mini-steps li{color:#E6EEF7}
+html[data-theme=dark] .mini-steps span{background:#0369A1}
+html[data-theme=dark] .guide-intro{background:#10304a;color:#E6EEF7}
+html[data-theme=dark] @media (prefers-reduced-motion:reduce){.hero-cta .btn-big{animation:none}}
+
+/* Página de confirmación */
+.conf-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}
+.conf-new{margin:1.5rem 0 .5rem}
+#resumen-conf dl{margin:1rem 0}
+
+/* Barra de progreso de la reserva */
+.progress-box{margin:0 0 .8rem}
+.progress-label{margin:0 0 .35rem;font-size:.9rem;font-weight:700;color:var(--navy)}
+progress{-webkit-appearance:none;appearance:none;width:100%;height:.7rem;border:0;border-radius:999px;background:#E2E8F0;overflow:hidden;display:block}
+progress::-webkit-progress-bar{background:#E2E8F0;border-radius:999px}
+progress::-webkit-progress-value{background:#F59E0B;border-radius:999px;transition:width .35s ease}
+progress::-moz-progress-bar{background:#F59E0B;border-radius:999px}
+progress.done::-webkit-progress-value{background:#16A34A}
+progress.done::-moz-progress-bar{background:#16A34A}
+html[data-theme=dark] .progress-label{color:#E6EEF7}
+html[data-theme=dark] progress,html[data-theme=dark] progress::-webkit-progress-bar{background:#1E3A55}
+@media (prefers-reduced-motion:reduce){progress::-webkit-progress-value{transition:none}}
+/* Pasos de la confirmación */
+.track{list-style:none;margin:1rem 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem}
+.track li{display:flex;align-items:center;gap:.5rem;padding:.55rem .7rem;border-radius:10px;background:#F1F5F9;color:#475467;font-size:.9rem}
+.track span{flex:none;width:1.7rem;height:1.7rem;border-radius:50%;background:#CBD5E1;color:#1E293B;font-weight:800;display:flex;align-items:center;justify-content:center}
+.track li.done{background:#D1FADF;color:#05603A}.track li.done span{background:#16A34A;color:#fff}
+.track li.now{background:#FEF0C7;color:#93370D;box-shadow:0 0 0 2px #F59E0B inset}.track li.now span{background:#F59E0B;color:#fff}
+html[data-theme=dark] .track li{background:#1E3A55;color:#CBD5E1}
+html[data-theme=dark] .track li.done{background:#0F3D2A;color:#A6F4C5}
+html[data-theme=dark] .track li.now{background:#4A3410;color:#FEDF89}
+
+.acc-toggle{display:flex;align-items:center;justify-content:center;gap:8px;margin:16px auto 20px;min-height:48px}
+.acc-toggle .acc-close{display:none}
+.acc-toggle[aria-expanded="true"] .acc-open{display:none}
+.acc-toggle[aria-expanded="true"] .acc-close{display:inline}
+.acc-toggle::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-3px}
+.acc-toggle[aria-expanded="true"]::after{transform:rotate(-135deg);margin-top:3px}
+.acc-panel[hidden]{display:none}
+
+.preview-banner{margin:0;padding:6px 12px;text-align:center;background:#0B2545;color:#fff;font:600 13px system-ui}

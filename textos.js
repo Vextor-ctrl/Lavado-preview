@@ -1,0 +1,25 @@
+/* Textos en español e inglés */
+var T = {
+  es: {
+    title: "Brillo del Puente | Reservá tu lavado de carro", service: "Servicio", vehicle: "Vehículo", extras: "Extras", place: "Lugar", when: "Cuándo", none: "Ninguno", pick: "Elegí una hora", empty: "Todavía no elegís nada.",
+    errServicio: "Elegí un servicio.", errFecha: "Elegí una fecha de hoy en adelante.", errHora: "Elegí una hora.", errNombre: "Escribí tu nombre (solo letras).", errTelefono: "Escribí tu teléfono: 8 números, sin espacios ni guiones.", errDireccion: "Escribí tu número de casa: 3 números y, si tiene, una letra al final (ejemplo: 124 o 124B).", errAcepto: "Marcá la casilla para continuar.", errDatos: "Necesitamos tu autorización para usar tus datos y tomar la reserva.", msgData: "Autorizo el uso de mis datos para gestionar la reserva.", deposit: "Adelanto", balance: "Saldo al terminar", copied: "Número copiado.", noCopy: "No se pudo copiar. Seleccionalo y copialo a mano.",
+    depText: "Para reservar tu hora, enviá un adelanto de {x} por SINPE Móvil. Se descuenta del total.",
+    policy: "Si cancelás con al menos {h} horas de anticipación, te devolvemos el adelanto completo. Si cancelás después, el adelanto no se devuelve.",
+    msgDep: "Adelanto por SINPE Móvil: {x} (te envío el comprobante en este chat)", msgBal: "Saldo al terminar", msgOk: "Acepto la política de cancelación. Autorizo el uso del agua y la electricidad de mi casa para el lavado, y que tomen fotos del vehículo antes del servicio.",
+    promoOk: "¡Código aplicado! Descuento del ", promoBad: "Ese código no existe.", promoEmpty: "Escribí un código.", busy: "ocupada", busyNote: "Esa hora ya está ocupada. Elegí otra.", sent: "Abrimos WhatsApp con tu reserva. Enviá el mensaje y el comprobante del SINPE para confirmarla.", popup: "Si no se abrió WhatsApp, permitilo en tu navegador y volvé a intentar.",
+    hello: "Hola, quiero reservar un lavado:", name: "Nombre", phone: "Teléfono", notes: "Notas", total: "Total", address: "Número de casa", included: "Incluido", discount: "Descuento",
+    progress: "Tu reserva: {n} de {t} pasos listos", progressDone: "¡Todo listo para reservar!",
+    home: "En tu casa", house: "Casa", ics: "Lavado de carro - Brillo del Puente", icsDesc: "Reserva pendiente de confirmar por WhatsApp.", remindMsg: "Quiero recibir un recordatorio por WhatsApp para mi próximo lavado.", icsNext: "¿Toca lavar el carro? - Brillo del Puente", icsNextDesc: "Reservá tu próximo lavado en la página de Brillo del Puente.", totalLbl: "Total", depLbl: "Adelanto: {x}", am: "a. m.", pm: "p. m.", locale: "es-CR"
+  },
+  en: {
+    title: "Brillo del Puente | Book your car wash", service: "Service", vehicle: "Vehicle", extras: "Extras", place: "Where", when: "When", none: "None", pick: "Choose a time", empty: "You haven't picked anything yet.",
+    errServicio: "Choose a service.", errFecha: "Choose a date from today onward.", errHora: "Choose a time.", errNombre: "Enter your name (letters only).", errTelefono: "Enter your phone: 8 digits, no spaces or dashes.", errDireccion: "Enter your house number: 3 digits and, if it has one, a letter at the end (example: 124 or 124B).", errAcepto: "Check the box to continue.", errDatos: "We need your authorization to use your data and take the booking.", msgData: "I authorize the use of my data to manage the booking.", deposit: "Deposit", balance: "Balance after the wash", copied: "Number copied.", noCopy: "Could not copy. Select it and copy it by hand.",
+    depText: "To hold your slot, send a deposit of {x} by SINPE Móvil. It is deducted from the total.",
+    policy: "If you cancel at least {h} hours ahead, we refund the full deposit. If you cancel later, the deposit is not refunded.",
+    msgDep: "SINPE Móvil deposit: {x} (I will send the receipt in this chat)", msgBal: "Balance after the wash", msgOk: "I accept the cancellation policy. I authorize the use of my home’s water and electricity for the wash, and photos of the vehicle before the service.",
+    promoOk: "Code applied! Discount of ", promoBad: "That code doesn't exist.", promoEmpty: "Enter a code.", busy: "taken", busyNote: "That time is already taken. Pick another.", sent: "We opened WhatsApp with your booking. Send the message and your SINPE receipt to confirm it.", popup: "If WhatsApp didn't open, allow pop-ups in your browser and try again.",
+    hello: "Hi, I'd like to book a car wash:", name: "Name", phone: "Phone", notes: "Notes", total: "Total", address: "House number", included: "Included", discount: "Discount",
+    progress: "Your booking: {n} of {t} steps done", progressDone: "All set to book!",
+    home: "At your home", house: "House", ics: "Car wash - Brillo del Puente", icsDesc: "Booking pending confirmation on WhatsApp.", remindMsg: "I would like a WhatsApp reminder for my next wash.", icsNext: "Time to wash the car? - Brillo del Puente", icsNextDesc: "Book your next wash on the Brillo del Puente page.", totalLbl: "Total", depLbl: "Deposit: {x}", am: "AM", pm: "PM", locale: "en-US"
+  }
+};

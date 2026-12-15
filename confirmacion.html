@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' 'sha256-zcqgUvC7Pgjz6JYsB/Z3mGI1MSk61fYlpxecXs6oOCY='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.pexels.com https://images.unsplash.com; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script>try { var t = localStorage.getItem("bdp_theme"); if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; document.documentElement.setAttribute("data-theme", t) } catch (e) { }</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B2A4A">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Brillo del Puente">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Reserva enviada | Brillo del Puente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="estilo-pro.css">
+  <link rel="stylesheet" href="tema-oscuro.css">
+  <link rel="stylesheet" href="extras.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido" data-es="Saltar al contenido principal" data-en="Skip to main content">Saltar
+    al contenido principal</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" data-es-label="Brillo del Puente, volver al inicio"
+        data-en-label="Brillo del Puente, back to home" aria-label="Brillo del Puente, volver al inicio">
+        <svg class="logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path d="M10 41A14 14 0 0 1 38 41" fill="none" stroke="#0EA5E9" stroke-width="4.5" stroke-linecap="round" />
+          <rect x="4" y="26" width="40" height="5.5" rx="2.75" fill="#0B2A4A" />
+          <path d="M5 45.5c4-2 8-2 12 0s8 2 12 0 8-2 12 0" fill="none" stroke="#0369A1" stroke-width="2.2"
+            stroke-linecap="round" />
+          <path d="M35 3l2.3 6.2L43.5 11.5 37.3 13.8 35 20l-2.3-6.2L26.5 11.5l6.2-2.3z" fill="#FFB800" />
+        </svg>
+        <span class="brand-name"><strong>Brillo</strong> del Puente</span>
+      </a>
+      <nav aria-label="Principal" data-es-label="Principal" data-en-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html#reservar" data-es="Reservar" data-en="Book">Reservar</a></li>
+          <li><a href="#terminos" data-es="Términos" data-en="Terms">Términos</a></li>
+          <li><a href="#privacidad" data-es="Privacidad" data-en="Privacy">Privacidad</a></li>
+          <li>
+            <div class="lang" role="group" aria-label="Idioma" data-es-label="Idioma" data-en-label="Language">
+              <button type="button" lang="es" data-lang="es" aria-pressed="true">Español</button>
+              <button type="button" lang="en" data-lang="en" aria-pressed="false">English</button>
+            </div>
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false"
+              data-es-label="Modo oscuro" data-en-label="Dark mode" aria-label="Modo oscuro"><svg class="i-moon"
+                viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z" />
+              </svg><svg class="i-sun" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+              </svg></button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1" class="legal">
+    <div class="wrap narrow">
+      <div class="confirm" id="confirmacion" tabindex="-1" role="status" hidden>
+        <svg class="check-anim" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+          <circle cx="26" cy="26" r="23" fill="none" stroke="#16A34A" stroke-width="4" />
+          <path d="M15 27l8 8 14-16" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <h1 data-es="¡Casi listo! Falta confirmar tu reserva" data-en="Almost done! Your booking still needs to be confirmed">¡Casi listo! Falta confirmar tu reserva</h1>
+        <ol class="track" aria-label="Progreso de tu reserva" data-es-label="Progreso de tu reserva" data-en-label="Your booking progress">
+          <li class="done"><span aria-hidden="true">✓</span><b data-es="Reserva enviada" data-en="Booking sent">Reserva enviada</b></li>
+          <li class="now" aria-current="step"><span aria-hidden="true">2</span><b data-es="Adelanto y comprobante" data-en="Deposit and receipt">Adelanto y comprobante</b></li>
+          <li><span aria-hidden="true">3</span><b data-es="Te confirmamos" data-en="We confirm">Te confirmamos</b></li>
+          <li><span aria-hidden="true">4</span><b data-es="¡Te lavamos!" data-en="We wash it!">¡Te lavamos!</b></li>
+        </ol>
+        <div id="resumen-conf"></div>
+        <ol>
+          <li data-es="Enviá el mensaje que se abrió en WhatsApp." data-en="Send the message that opened in WhatsApp.">Enviá el mensaje que se abrió en WhatsApp.</li>
+          <li data-es="Hacé el adelanto por SINPE Móvil y mandá el comprobante en ese mismo chat." data-en="Pay the deposit by SINPE Móvil and send the receipt in the same chat.">Hacé el adelanto por SINPE Móvil y mandá el comprobante en ese mismo chat.</li>
+          <li data-es="Te respondemos para confirmar la hora. ¡Listo!" data-en="We reply to confirm the time. Done!">Te respondemos para confirmar la hora. ¡Listo!</li>
+        </ol>
+        <p class="strong" data-es="Importante: tu reserva no queda confirmada hasta que la persona que recibe el WhatsApp te responda. Esperá su mensaje." data-en="Important: your booking is not confirmed until the person who receives the WhatsApp replies. Please wait for their message.">Importante: tu reserva no queda confirmada hasta que la persona que recibe el WhatsApp te responda. Esperá su mensaje.</p>
+        <div class="conf-actions">
+          <a class="btn" id="reabrir" href="#" target="_blank" rel="noopener" data-es="Abrir WhatsApp otra vez" data-en="Open WhatsApp again">Abrir WhatsApp otra vez</a>
+          <a class="btn btn-outline" id="gcal" href="#" target="_blank" rel="noopener" data-es="Agregar a Google Calendar" data-en="Add to Google Calendar">Agregar a Google Calendar</a>
+          <a class="btn btn-outline" id="gcal2" href="#" target="_blank" rel="noopener" data-es="Recordarme el próximo lavado (Google)" data-en="Remind me of my next wash (Google)">Recordarme el próximo lavado (Google)</a>
+          <button type="button" class="btn btn-outline" id="btn-ics" data-es="Descargar para otro calendario (.ics)" data-en="Download for another calendar (.ics)">Descargar para otro calendario (.ics)</button>
+          <button type="button" class="btn btn-outline" id="btn-ics2" data-es="Descargar recordatorio (.ics)" data-en="Download reminder (.ics)">Descargar recordatorio (.ics)</button>
+        </div>
+      </div>
+      <div class="confirm" id="sin-reserva" hidden>
+        <h1 data-es="No hay una reserva reciente" data-en="No recent booking">No hay una reserva reciente</h1>
+        <p data-es="Si ya enviaste tu reserva, esperá la respuesta por WhatsApp. Si no, podés hacer una nueva." data-en="If you already sent your booking, wait for the WhatsApp reply. If not, you can make a new one.">Si ya enviaste tu reserva, esperá la respuesta por WhatsApp. Si no, podés hacer una nueva.</p>
+      </div>
+      <p class="conf-new"><a class="btn btn-big" href="index.html#reservar" data-es="Hacer otra reserva" data-en="Make another booking">Hacer otra reserva</a></p>
+      <p><a href="index.html" data-es="Volver al inicio" data-en="Back to home">Volver al inicio</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p data-es="&copy; 2026 Brillo del Puente. Hecho en Costa Rica."
+        data-en="&copy; 2026 Brillo del Puente. Made in Costa Rica.">&copy; 2026 Brillo del Puente. Hecho en Costa Rica.
+      </p>
+    </div>
+  </footer>
+  <script src="datos.js"></script>
+  <script src="textos.js"></script>
+  <script src="confirmacion.js"></script>
+</body>
+
+</html>
