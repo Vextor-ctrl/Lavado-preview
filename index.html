@@ -2,6 +2,8 @@
 <html lang="es-CR">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-L5zXB61IkZUpUloKj3aRtrJJZiTszoVkYOtwigAegnI='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.pexels.com https://images.unsplash.com; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <script>try{var t=localStorage.getItem("bdp_theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0B2A4A">
@@ -20,7 +22,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<p style="margin:0;padding:6px 12px;text-align:center;background:#0B2545;color:#fff;font:600 13px system-ui">Vista previa / Preview: datos personales ocultos, precios de ejemplo.</p>
+  <p class="preview-banner">Vista previa / Preview: datos personales ocultos, precios de ejemplo.</p>
   <a class="skip-link" href="#contenido" data-es="Saltar al contenido principal" data-en="Skip to main content">Saltar al contenido principal</a>
 
   <header class="site-header">
@@ -31,7 +33,7 @@
       </a>
       <nav aria-label="Principal" data-es-label="Principal" data-en-label="Main">
         <ul class="nav-list">
-          <li><a href="#reservar" data-es="Reservar" data-en="Book">Reservar</a></li>
+          <li><a class="nav-cta" href="#reservar" data-es="Reservar" data-en="Book">Reservar</a></li>
           <li><a href="#por-que" data-es="Por qué elegirnos" data-en="Why us">Por qué elegirnos</a></li>
           <li>
             <div class="lang" role="group" aria-label="Idioma" data-es-label="Idioma" data-en-label="Language">
@@ -54,7 +56,21 @@
           <p class="eyebrow" data-es="Lavado de carros en tu residencial" data-en="Car wash in your community">Lavado de carros en tu residencial</p>
           <h1 id="titulo-hero" data-es="Tu carro, brillante y sin filas" data-en="Your car, sparkling and no waiting">Tu carro, brillante y sin filas</h1>
           <p class="lead" data-es="Somos tus vecinos y vamos a tu casa. Elegí el servicio y los productos que querés que usemos, y reservá tu hora en un minuto." data-en="We are your neighbors and we come to you. Pick your service and the products you want us to use, and book your time in a minute.">Somos tus vecinos y vamos a tu casa. Elegí el servicio y los productos que querés que usemos, y reservá tu hora en un minuto.</p>
-          <a class="btn btn-big" href="#reservar" data-es="Reservar ahora" data-en="Book now">Reservar ahora</a>
+          <div class="hero-cta">
+            <a class="btn btn-big" href="#reservar" data-es="Reservar mi lavado" data-en="Book my wash">Reservar mi lavado</a>
+            <p class="cta-note" data-es="Sin crear cuenta · Adelanto reembolsable" data-en="No account needed · Refundable deposit">Sin crear cuenta · Adelanto reembolsable</p>
+          </div>
+          <ol class="mini-steps" aria-label="Cómo reservar en 3 pasos" data-es-label="Cómo reservar en 3 pasos" data-en-label="How to book in 3 steps">
+            <li><span aria-hidden="true">1</span><b data-es="Elegí tu servicio" data-en="Pick your service">Elegí tu servicio</b></li>
+            <li><span aria-hidden="true">2</span><b data-es="Escogé fecha y hora" data-en="Choose date and time">Escogé fecha y hora</b></li>
+            <li><span aria-hidden="true">3</span><b data-es="Enviá por WhatsApp" data-en="Send on WhatsApp">Enviá por WhatsApp</b></li>
+          </ol>
+          <p class="first-time"><a href="#como" data-es="¿Primera vez? Mirá cómo funciona ↓" data-en="First time? See how it works ↓">¿Primera vez? Mirá cómo funciona ↓</a></p>
+          <ul class="price-chips" aria-label="Precios desde" data-es-label="Precios desde" data-en-label="Starting prices">
+            <li><span class="chip-name" data-es="Exprés" data-en="Express">Exprés</span><span class="chip-from" data-es="desde" data-en="from">desde</span><strong data-service="expres"></strong></li>
+            <li><span class="chip-name" data-es="Completo" data-en="Full">Completo</span><span class="chip-from" data-es="desde" data-en="from">desde</span><strong data-service="completo"></strong></li>
+            <li><span class="chip-name" data-es="Premium" data-en="Premium">Premium</span><span class="chip-from" data-es="desde" data-en="from">desde</span><strong data-service="premium"></strong></li>
+          </ul>
         </div>
         <svg class="hero-art" viewBox="0 0 320 200" role="img" data-es-label="Ilustración de un carro azul rodeado de burbujas" data-en-label="Illustration of a blue car surrounded by bubbles" aria-label="Ilustración de un carro azul rodeado de burbujas">
           <ellipse cx="160" cy="176" rx="130" ry="12" fill="#0B2A4A" opacity=".12"/>
@@ -65,6 +81,18 @@
           <circle cx="270" cy="130" r="8" fill="#FFD23F"/>
           <g fill="#fff" stroke="#0EA5E9" stroke-width="3"><circle cx="60" cy="60" r="16"/><circle cx="262" cy="52" r="22"/><circle cx="214" cy="26" r="10"/><circle cx="100" cy="28" r="9"/><circle cx="296" cy="100" r="9"/></g>
         </svg>
+      </div>
+    </section>
+
+    <section id="como" class="how" aria-labelledby="titulo-como">
+      <div class="wrap">
+        <h2 id="titulo-como" data-es="Así de fácil" data-en="As simple as that">Así de fácil</h2>
+        <ol class="how-list">
+          <li><span class="num" aria-hidden="true">1</span><div><h3 data-es="Elegí" data-en="Choose">Elegí</h3><p data-es="Escogé el servicio, el tipo de carro y los extras." data-en="Pick the service, vehicle type and extras.">Escogé el servicio, el tipo de carro y los extras.</p></div></li>
+          <li><span class="num" aria-hidden="true">2</span><div><h3 data-es="Reservá" data-en="Book">Reservá</h3><p data-es="Seleccioná fecha y hora, y escribí tu número de casa." data-en="Select a date and time and enter your house number.">Seleccioná fecha y hora, y escribí tu número de casa.</p></div></li>
+          <li><span class="num" aria-hidden="true">3</span><div><h3 data-es="Enviá el adelanto" data-en="Send the deposit">Enviá el adelanto</h3><p data-es="Se abre WhatsApp con tu reserva lista: envíala y mandá el comprobante del adelanto por SINPE Móvil (transferencia desde tu celular)." data-en="WhatsApp opens with your booking ready: send it and add the deposit receipt from SINPE Móvil (a phone bank transfer).">Se abre WhatsApp con tu reserva lista: envíala y mandá el comprobante del adelanto por SINPE Móvil (transferencia desde tu celular).</p></div></li>
+          <li><span class="num" aria-hidden="true">4</span><div><h3 data-es="Te lavamos" data-en="We wash it">Te lavamos</h3><p data-es="Te confirmamos por WhatsApp y vamos a tu casa a la hora acordada." data-en="We confirm on WhatsApp and come to your home at the agreed time.">Te confirmamos por WhatsApp y vamos a tu casa a la hora acordada.</p></div></li>
+        </ol>
       </div>
     </section>
 
@@ -91,19 +119,32 @@
       </div>
     </section>
 
-    <section id="como" class="how" aria-labelledby="titulo-como">
+    <section id="calculadora" class="calc" aria-labelledby="titulo-calc">
       <div class="wrap">
-        <h2 id="titulo-como" data-es="Así de fácil" data-en="As simple as that">Así de fácil</h2>
-        <ol class="how-list">
-          <li><span class="num" aria-hidden="true">1</span><div><h3 data-es="Elegí" data-en="Choose">Elegí</h3><p data-es="Escogé el servicio, el tipo de carro y los extras." data-en="Pick the service, vehicle type and extras.">Escogé el servicio, el tipo de carro y los extras.</p></div></li>
-          <li><span class="num" aria-hidden="true">2</span><div><h3 data-es="Reservá" data-en="Book">Reservá</h3><p data-es="Seleccioná fecha y hora, y escribí tu número de casa." data-en="Select a date and time and enter your house number.">Seleccioná fecha y hora, y escribí tu número de casa.</p></div></li>
-          <li><span class="num" aria-hidden="true">3</span><div><h3 data-es="Enviá el adelanto" data-en="Send the deposit">Enviá el adelanto</h3><p data-es="Se abre WhatsApp: mandá el mensaje y el comprobante de SINPE Móvil." data-en="WhatsApp opens: send the message and your SINPE Móvil receipt.">Se abre WhatsApp: mandá el mensaje y el comprobante de SINPE Móvil.</p></div></li>
-          <li><span class="num" aria-hidden="true">4</span><div><h3 data-es="Te lavamos" data-en="We wash it">Te lavamos</h3><p data-es="Te confirmamos por WhatsApp y vamos a tu casa a la hora acordada." data-en="We confirm on WhatsApp and come to your home at the agreed time.">Te confirmamos por WhatsApp y vamos a tu casa a la hora acordada.</p></div></li>
-        </ol>
+        <h2 id="titulo-calc" data-es="Calculá tu precio" data-en="Estimate your price">Calculá tu precio</h2>
+        <p class="note" data-es="Elegí y mirá el total al instante. Es el precio final; el adelanto se descuenta del total." data-en="Pick and see the total instantly. It is the final price; the deposit is deducted from the total.">Elegí y mirá el total al instante. Es el precio final; el adelanto se descuenta del total.</p>
+        <div class="calc-grid">
+          <fieldset><legend data-es="Servicio" data-en="Service">Servicio</legend><div class="options" id="calc-serv"></div></fieldset>
+          <fieldset><legend data-es="Vehículo" data-en="Vehicle">Vehículo</legend><div class="options small" id="calc-veh"></div></fieldset>
+          <fieldset><legend data-es="Extras (opcional)" data-en="Extras (optional)">Extras (opcional)</legend><div class="options" id="calc-ext"></div></fieldset>
+          <div class="calc-total" role="status" aria-live="polite">
+            <span data-es="Total" data-en="Total">Total</span>
+            <strong id="calc-total">₡0</strong>
+            <span class="calc-dep" id="calc-dep"></span>
+            <button type="button" class="btn btn-big" id="calc-go" data-es="Reservar con esta selección" data-en="Book with this selection">Reservar con esta selección</button>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="gallery-section" aria-labelledby="titulo-galeria">
+    <section id="trabajos" class="gallery-section" aria-labelledby="titulo-trabajos" hidden>
+      <div class="wrap">
+        <h2 id="titulo-trabajos" data-es="Nuestro trabajo" data-en="Our work">Nuestro trabajo</h2>
+        <ul class="gallery" id="trabajos-lista"></ul>
+      </div>
+    </section>
+
+    <section id="galeria-ejemplo" class="gallery-section" aria-labelledby="titulo-galeria">
       <div class="wrap">
         <h2 id="titulo-galeria" data-es="Cuidamos tu carro con cariño" data-en="We care for your car with love">Cuidamos tu carro con cariño</h2>
         <ul class="gallery">
@@ -119,6 +160,7 @@
     <section id="reservar" class="booking" aria-labelledby="titulo-reservar">
       <div class="wrap">
         <h2 id="titulo-reservar" data-es="Reservá tu cita" data-en="Book your appointment">Reservá tu cita</h2>
+        <p class="guide-intro" data-es="Son 6 pasos cortos y no necesitás cuenta. Al final se abre WhatsApp con tu reserva lista: solo tenés que enviarla." data-en="6 short steps, no account needed. At the end WhatsApp opens with your booking ready: just send it.">Son 6 pasos cortos y no necesitás cuenta. Al final se abre WhatsApp con tu reserva lista: solo tenés que enviarla.</p>
         <p class="note" data-es="Precios de ejemplo. Al final se abre WhatsApp con tu reserva lista para enviar." data-en="Sample prices. At the end, WhatsApp opens with your booking ready to send.">Precios de ejemplo. Al final se abre WhatsApp con tu reserva lista para enviar.</p>
         <noscript><p class="empty">Esta página necesita JavaScript para reservar. / This page needs JavaScript to book.</p></noscript>
 
@@ -227,9 +269,14 @@
                 <label for="acepto-datos"><span data-es="Autorizo el uso de mis datos para gestionar mi reserva, según el" data-en="I authorize the use of my data to manage my booking, as described in the">Autorizo el uso de mis datos para gestionar mi reserva, según el</span> <a href="legal.html#privacidad" target="_blank" rel="noopener"><span data-es="aviso de privacidad" data-en="privacy notice">aviso de privacidad</span><span class="visually-hidden" data-es=" (se abre en una pestaña nueva)" data-en=" (opens in a new tab)"> (se abre en una pestaña nueva)</span></a>.</label>
               </div>
               <p class="error" id="err-datos" hidden></p>
+              <div class="check">
+                <input type="checkbox" id="recordar">
+                <label for="recordar"><span data-es="(Opcional) Quiero que me recuerden por WhatsApp mi próximo lavado." data-en="(Optional) I would like a WhatsApp reminder for my next wash.">(Opcional) Quiero que me recuerden por WhatsApp mi próximo lavado.</span></label>
+              </div>
             </div>
             <button type="submit" class="btn btn-big" data-es="Reservar por WhatsApp" data-en="Book via WhatsApp">Reservar por WhatsApp</button>
             <p class="hint" id="aviso" role="status"></p>
+            <button type="button" class="btn btn-outline" id="btn-ics2" hidden data-es="Recordarme el próximo lavado" data-en="Remind me of my next wash">Recordarme el próximo lavado</button>
             <button type="button" class="btn btn-outline" id="btn-ics" hidden data-es="Agregar a mi calendario" data-en="Add to my calendar">Agregar a mi calendario</button>
           </aside>
         </form>
@@ -281,6 +328,9 @@
   </div>
   <div class="sticky-cta" id="sticky-cta"><a class="btn" href="#reservar" data-es="Reservar mi lavado" data-en="Book my wash">Reservar mi lavado</a></div>
   <script src="reservados.js"></script>
+  <script src="trabajos.js"></script>
+  <script src="galeria.js"></script>
   <script src="app.js"></script>
+  <script src="cursor.js"></script>
 </body>
 </html>

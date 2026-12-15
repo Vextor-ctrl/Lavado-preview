@@ -1,5 +1,5 @@
-var CACHE = "bdp-v2";
-var SHELL = ["./", "index.html", "legal.html", "styles.css", "app.js", "legal.js", "reservados.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+var CACHE = "bdp-v6";
+var SHELL = ["./", "index.html", "legal.html", "styles.css", "app.js", "legal.js", "reservados.js", "trabajos.js", "galeria.js", "cursor.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
 });
